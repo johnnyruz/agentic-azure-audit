@@ -6,4 +6,6 @@
 - Activate it with `source .venv/bin/activate` before running any Python commands.
 - **Lint:** `ruff check .` (and `ruff format --check .` for formatting)
 - **Test:** `pytest`
-- The repo is currently empty (initial commit). As code is added, install new dependencies into the venv and update `requirements.txt` or `pyproject.toml` accordingly.
+- **Run auditor (stub, no API key):** `cd azure-auditor && python main.py`
+- **Run auditor (live):** set `ANTHROPIC_API_KEY` in `azure-auditor/.env`, then `cd azure-auditor && python main.py`
+- Dependencies: `pip install -r requirements.txt`
