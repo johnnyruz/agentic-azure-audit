@@ -8,7 +8,8 @@ Multi-agent Azure tenant infrastructure auditor built with Pydantic AI. Audits s
 source .venv/bin/activate
 pip install -r requirements.txt
 cp azure-auditor/.env.example azure-auditor/.env
-# Set ANTHROPIC_API_KEY for live agents, or leave unset for STUB_MODE
+# Live agents: set ANTHROPIC_API_KEY (default) or Azure OpenAI vars (AGENT_PROVIDER=azure)
+# Leave credentials unset to run in STUB_MODE
 cd azure-auditor && python main.py
 ```
 

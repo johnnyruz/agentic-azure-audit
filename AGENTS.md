@@ -7,5 +7,6 @@
 - **Lint:** `ruff check .` (and `ruff format --check .` for formatting)
 - **Test:** `pytest`
 - **Run auditor (stub, no API key):** `cd azure-auditor && python main.py`
-- **Run auditor (live):** set `ANTHROPIC_API_KEY` in `azure-auditor/.env`, then `cd azure-auditor && python main.py`
+- **Run auditor (live Anthropic):** `ANTHROPIC_API_KEY` in `azure-auditor/.env` (default `AGENT_PROVIDER=anthropic`)
+- **Run auditor (live Azure OpenAI):** `AGENT_PROVIDER=azure`, `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY`, `AZURE_OPENAI_DEPLOYMENT` in `.env`
 - Dependencies: `pip install -r requirements.txt`
